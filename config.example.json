@@ -1,0 +1,15 @@
+{
+  "port": 4590,
+  "cache_ttl_seconds": 120,
+  "_comment": "Copy this file to config.json and paste your real cookie strings. config.json is gitignored. To get a cookie: log in to https://ollama.com -> DevTools -> Network tab -> reload -> click the first document request -> Request Headers -> copy the full value of the 'Cookie:' line -> paste below. See README.md section 'How to get your cookie' for details.",
+  "accounts": [
+    {
+      "name": "Main",
+      "cookie": "PASTE_FULL_COOKIE_STRING_HERE"
+    },
+    {
+      "name": "Account 2",
+      "cookie": "PASTE_FULL_COOKIE_STRING_HERE"
+    }
+  ]
+}

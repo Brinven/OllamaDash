@@ -1,0 +1,12 @@
+node_modules/
+config.json
+history.db
+history.db-*
+*.log
+.DS_Store
+
+# Claude Code machine-local settings (permission allowlist, etc.)
+.claude/settings.local.json
+
+# Personal operator cheatsheet (real hostnames/account names — kept local)
+COMMANDS.md

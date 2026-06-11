@@ -1,0 +1,19 @@
+{
+  "name": "ollamadash",
+  "version": "1.0.0",
+  "description": "Personal dashboard for Ollama cloud usage across multiple accounts",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "sync-cookie": "node sync-cookie.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "express": "^4.21.2"
+  },
+  "private": true
+}
