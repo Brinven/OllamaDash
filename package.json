@@ -8,6 +8,11 @@
     "start": "node server.js",
     "sync-cookie": "node sync-cookie.mjs"
   },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Brinven/OllamaDash.git"
+  },
   "engines": {
     "node": ">=18"
   },
